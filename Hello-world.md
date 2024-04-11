@@ -1,4 +1,5 @@
 examples of a hello world program in example.gold
+
 single-line:
 
     class start function void main String[]\_args start sysout << "Hello\_world" ; end end
