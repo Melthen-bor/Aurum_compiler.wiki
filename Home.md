@@ -1,1 +1,1 @@
-Welcome to the javafront wiki!
+Welcome to the gold wiki!
