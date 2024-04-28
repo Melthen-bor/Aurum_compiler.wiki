@@ -26,3 +26,13 @@ fortran result:
     program example
       write(*,*) "Hello, world"
     end program example
+
+c++ result:
+
+    #include <iostream>
+    #include <fstream>
+    #include <string>
+    int main(){
+      cout << "Hello, world";
+      return 0;
+    }
