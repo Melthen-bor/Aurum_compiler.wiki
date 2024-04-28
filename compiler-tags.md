@@ -2,6 +2,8 @@
 * [sf]=source file without extension
 * [obj]=respective object tag
 * [lang]=respective language tag
+# compiler command format
+[sf] [obj] [lang]
 # language tags
 |    tag    |language|output file|compiler used|
 |-----------|--------|-----------|-------------|
