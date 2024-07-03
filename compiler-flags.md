@@ -1,6 +1,5 @@
-# flags
-|    tag    |function|
-|-----------|--------------------|
+|    tag    |function|page on|
+|-----------|--------------------|---|
 |-java|compiles to .java file|
 |-fort|compiles to .f90 file|
 |-cpp|compiles to .cpp file|
