@@ -2,12 +2,12 @@ examples of a hello world program in example.gold
 
 single-line:
 
-    program start sysout << "Hello,\_world" ; end
+    program start sysout << " Hello, %_world " ; end
 
 multi-line:
 
     program start
-    sysout << "Hello,\_world" ;
+    sysout << " Hello, %_ world " ;
     end
 
 java result:
@@ -30,9 +30,6 @@ fortran result:
 c++ result:
 
     #include <iostream>
-    #include <fstream>
-    #include <string>
     int main(){
       cout << "Hello, world";
-      return 0;
     }
