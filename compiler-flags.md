@@ -22,3 +22,5 @@
 |-stable|disables debug mode|
 |-debug|uses newest compiler for target language|
 |-release|uses most stable compiler for target language|
+|-linux|enables linux mode|
+|-other|disables linux mode|
