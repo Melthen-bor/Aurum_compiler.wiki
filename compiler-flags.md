@@ -1,0 +1,25 @@
+# flags
+|    tag    |function|
+|-----------|--------------------|
+|-java|compiles to .java file|
+|-fort|compiles to .f90 file|
+|-cpp|compiles to .cpp file|
+|-cpp_h|compiles to .hpp file|
+|-show|enables token counter mode|
+|-hide|disables token counter mode|
+|-kernel|enables kernel mode|
+|-app|disables kernel mode|
+|-new|enables setup mode|
+|-old|disables setup mode|
+|-update|enables update mode|
+|-complete|disables update mode|
+|-package|enables package mode|
+|-compile|disables package mode|
+|-obj|enables temp preprocessor files|
+|-noObj|disables temp preprocessor files|
+|-last|enables close after compilation mode|
+|-continue|disables close after compilation mode|
+|-test|enables debug mode|
+|-stable|disables debug mode|
+|-debug|uses newest compiler for target language|
+|-release|uses most stable compiler for target language|
