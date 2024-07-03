@@ -4,8 +4,8 @@
 |-fort|compiles to .f90 file|
 |-cpp|compiles to .cpp file|
 |-cpp_h|compiles to .hpp file|
-|-show|enables token counter mode|
-|-hide|disables token counter mode|
+|-show|enables token counter mode|[token counter mode](https://github.com/Melthen-bor/Auris_compiler/wiki/Token-counter-mode)|
+|-hide|disables token counter mode|[token counter mode](https://github.com/Melthen-bor/Auris_compiler/wiki/Token-counter-mode)|
 |-kernel|enables kernel mode|
 |-app|disables kernel mode|
 |-new|enables setup mode|
