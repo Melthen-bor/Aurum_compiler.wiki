@@ -8,8 +8,8 @@
 |-hide|disables token counter mode|[token counter mode](https://github.com/Melthen-bor/Auris_compiler/wiki/Token-counter-mode)|
 |-kernel|enables kernel mode|
 |-app|disables kernel mode|
-|-new|enables setup mode|
-|-old|disables setup mode|
+|-new|enables setup mode|[setup mode](https://github.com/Melthen-bor/Auris_compiler/wiki/Setup-mode)|
+|-old|disables setup mode|[setup mode](https://github.com/Melthen-bor/Auris_compiler/wiki/Setup-mode)|
 |-update|enables update mode|
 |-complete|disables update mode|
 |-package|enables package mode|
