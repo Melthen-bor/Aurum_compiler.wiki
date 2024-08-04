@@ -1,5 +1,5 @@
 # Use
-used to compile kernel-auris a subset of auris
+used to compile kernel-aurum a subset of aurum
 # Interacts with
 * Linux mode
 # Function
