@@ -1,9 +1,9 @@
-Welcome to the Auris wiki!
+Welcome to the Aurum wiki!
 # FAQ
-Q: Why the name Auris?
+Q: Why the name Aurum?
 
-A: I chose the name Auris because auris means gold in Latin and gold is shiny and soft. I want the programming to be easy to program in hence the soft metaphor. I also want it to be attractive for beginners hence the shiny metaphor. Gold is the perfect thing to compare the language to using that metaphor.
+A: I chose the name Aurum because aurum means gold in Latin and gold is shiny and soft. I want the programming to be easy to program in hence the soft metaphor. I also want it to be attractive for beginners hence the shiny metaphor. Gold is the perfect thing to compare the language to using that metaphor.
 
-Q: Does Auris have a mascot?
+Q: Does Aurum have a mascot?
 
 A: No but I do want the mascot to be an Orange tabbie cat
