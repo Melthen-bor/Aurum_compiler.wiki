@@ -1,4 +1,4 @@
-Welcome to the Aurum wiki!
+Aurum is a simple, easy, and portable programming language for library compilatation
 # FAQ
 Q: Why the name Aurum?
 
