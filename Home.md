@@ -6,4 +6,4 @@ A: I chose the name Aurum because aurum means gold in Latin and gold is shiny an
 
 Q: Does Aurum have a mascot?
 
-A: No but I do want the mascot to be an Orange tabbie cat
+A: No.
