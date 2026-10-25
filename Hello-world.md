@@ -1,5 +1,0 @@
-`program start`
-
-`sysout<<"Hello, world";`
-
-`end`
